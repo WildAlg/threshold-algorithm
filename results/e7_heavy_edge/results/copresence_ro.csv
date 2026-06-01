@@ -1,0 +1,5 @@
+graph,frac,S,mean_err,std_err,n
+copresence,0.05,836,0.1443,0.0699,10
+copresence,0.10,1672,0.0407,0.0323,10
+copresence,0.15,2508,0.0119,0.0059,10
+copresence,0.20,3345,0.0064,0.0049,10

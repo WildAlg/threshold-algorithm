@@ -1,0 +1,34 @@
+\begin{table*}[t]\centering
+\caption{Matched-space comparison. The adaptive (threshold) algorithm self-selects its storage $S$ (number of stored edges, shown per stream); every other method is then run at the \emph{same} budget $M=S$ and given \emph{only} that budget---\emph{no} $T$ (the $T$-dependent methods fall back to the budget-feasible rate $p{=}M/m$). Cells are mean relative error over random orders ($-$ = no usable estimate at this budget). The \emph{Adaptive (ours)} row marks our method---it is \emph{not} the most accurate here (see text); the variance-reduced reservoir samplers are lower. Faithful MV20 cannot reach this budget (its space floors above $S$); its realized-space frontier is in Section~\ref{sec:exp-frontier}.}\label{table:matched}
+\footnotesize
+\begin{tabular}{|l|r|r|r|}
+\toprule
+Algorithm @ $M=S$ & sx-superuser & wiki-talk & cit-HepPh \\
+\midrule
+stored edges $S$ & 32,781 & 131,087 & 32,781 \\
+\midrule
+\emph{Adaptive (ours)} & $0.065$ & $0.034$ & $0.056$ \\
+\midrule
+BuriolPODS & $2.261$ & $6.332$ & $0.079$ \\
+ColorfulTC & $0.051$ & $0.026$ & $0.018$ \\
+Doulion & $0.073$ & $0.035$ & $0.074$ \\
+FURL & $0.087$ & $0.032$ & $0.048$ \\
+GreatI & $0.030$ & $0.013$ & $0.011$ \\
+GreatII & $0.024$ & $0.013$ & $0.010$ \\
+GreatPlus & $0.025$ & $0.020$ & $0.011$ \\
+HeavyOracle & $0.073$ & $0.035$ & $-$ \\
+MVV16 & $0.073$ & $0.035$ & $0.074$ \\
+Martingale & $0.028$ & $0.015$ & $0.006$ \\
+MascotC & $0.073$ & $0.035$ & $0.074$ \\
+MascotI & $0.038$ & $0.018$ & $0.016$ \\
+NaiveScale & $0.108$ & $0.037$ & $0.062$ \\
+ThinkDAcc & $0.028$ & $0.015$ & $0.006$ \\
+ThinkDFast & $0.028$ & $0.015$ & $0.005$ \\
+TriangleSparsifier & $0.073$ & $0.035$ & $0.074$ \\
+TriestBase & $0.091$ & $0.034$ & $0.068$ \\
+TriestImpr & $0.028$ & $0.015$ & $0.006$ \\
+WRS & $0.030$ & $0.014$ & $0.009$ \\
+WedgeSampling & $0.053$ & $-$ & $0.007$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,8 @@
+graph,mult,S,S_frac,mean_err
+stackoverflow,2,262160,0.00930,0.1209
+stackoverflow,5,367018,0.01302,0.0747
+stackoverflow,10,524305,0.01860,0.0347
+stackoverflow,20,524305,0.01860,0.0347
+stackoverflow,50,1048594,0.03721,0.0133
+stackoverflow,100,1048594,0.03721,0.0133
+stackoverflow,200,1048594,0.03721,0.0133

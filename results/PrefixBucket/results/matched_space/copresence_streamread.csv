@@ -1,0 +1,4 @@
+graph,eps,adaptive_frac,adaptive_err,reservoir_native_frac,reservoir_extrap_frac
+copresence,0.2,0.0617,0.095,0.93,0.025
+copresence,0.1,0.0617,0.095,0.97,0.025
+copresence,0.05,0.0617,0.095,0.985,0.07

@@ -1,0 +1,7 @@
+graph,eps,S,S_frac,mean_err,std_err,trials
+copresence,0.05,10141,0.60634,0.0306029,,10
+copresence,0.1,9998,0.59779,0.066759,,10
+copresence,0.15,8606,0.51456,0.0602247,,10
+copresence,0.2,8855,0.52945,0.0800092,,10
+copresence,0.3,8713,0.52096,0.153,,10
+copresence,0.5,7431,0.4443,0.250002,,10

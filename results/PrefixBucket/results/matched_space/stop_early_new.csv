@@ -1,0 +1,16 @@
+graph,m,S,S_frac,adaptive_err,stopped_native_err,stopped_extrap_err,confirm_baseline,confirm_err
+reddit,124330,8203,0.066,0.094,0.9999,0.5905,,
+reddit,124330,8203,0.066,,,,TriestImpr,0.9997
+reddit,124330,8203,0.066,,,,ThinkDAcc,0.9997
+reddit,124330,8203,0.066,,,,Martingale,0.9997
+reddit,124330,8203,0.066,,,,NaiveScale,0.9997
+copresence,16725,1032,0.0617,0.095,0.9999,0.6131,,
+copresence,16725,1032,0.0617,,,,TriestImpr,0.9998
+copresence,16725,1032,0.0617,,,,ThinkDAcc,0.9998
+copresence,16725,1032,0.0617,,,,Martingale,0.9998
+copresence,16725,1032,0.0617,,,,NaiveScale,0.9998
+stackoverflow,28183518,367018,0.013,0.075,1.0,0.4314,,
+stackoverflow,28183518,367018,0.013,,,,TriestImpr,1.0
+stackoverflow,28183518,367018,0.013,,,,ThinkDAcc,1.0
+stackoverflow,28183518,367018,0.013,,,,Martingale,1.0
+stackoverflow,28183518,367018,0.013,,,,NaiveScale,1.0

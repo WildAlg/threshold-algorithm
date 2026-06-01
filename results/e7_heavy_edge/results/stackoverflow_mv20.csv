@@ -1,0 +1,4 @@
+graph,eps,S,S_frac,mean_err,std_err,trials
+stackoverflow,0.05,14126406,0.50123,NA,,10
+stackoverflow,0.1,14232685,0.505,NA,,10
+stackoverflow,0.15,14273071,0.50643,NA,,10

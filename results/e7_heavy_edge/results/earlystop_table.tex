@@ -1,0 +1,17 @@
+\begin{table}[t]\centering
+\caption{Early stopping: stream consumed before an estimate is available. The threshold algorithm halts after its self-selected prefix of $S$ edges; every reservoir/sampling baseline is single-pass but must ingest all $m$ edges to finalize its sample. At the matched operating point of Table~\ref{table:matched}, we report the edges the threshold algorithm reads and the resulting stream-read reduction $m/S$ over any whole-stream method. The reduction grows with stream length: on the billion-edge com-friendster the algorithm answers after $0.46\%$ of the stream, a $215\times$ reduction.}\label{table:earlystop}
+\footnotesize
+\begin{tabular}{|l|r|r|r|r|}
+\toprule
+Stream & $m$ & adaptive reads $S$ & $S/m$ & reduction $m/S$ \\
+\midrule
+sx-superuser & 714,570 & 32,781 & 4.6\% & $22\times$ \\
+wiki-talk & 1,394,039 & 131,087 & 9.4\% & $11\times$ \\
+cit-HepPh & 3,148,447 & 32,781 & 1.0\% & $96\times$ \\
+com-orkut & 117,185,083 & 1,048,594 & 0.9\% & $112\times$ \\
+com-friendster & 1,806,067,135 & 8,388,629 & 0.5\% & $215\times$ \\
+\midrule
+\emph{any reservoir/sampling method} & $m$ & $m$ & $100\%$ & $1\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

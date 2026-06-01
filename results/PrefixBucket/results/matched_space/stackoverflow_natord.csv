@@ -1,0 +1,20 @@
+graph,m,S_nat,S_frac,Q,method,mean_err,std_err,note
+stackoverflow,28183518,311,1e-05,65,Adaptive (ours),423569979.9168,,"stops at Q, extrapolates"
+stackoverflow,28183518,311,1e-05,65,ColorfulTC,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,Doulion,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,FURL,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,GreatI,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,GreatII,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,GreatPlus,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,MVV16,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,Martingale,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,MascotC,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,MascotI,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,NaiveScale,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,ThinkDAcc,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,ThinkDFast,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,TriangleSparsifier,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,TriestBase,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,TriestImpr,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,WRS,1.0,423569979.9168,native|extrap
+stackoverflow,28183518,311,1e-05,65,WedgeSampling,1.0,418562152.7865,native|extrap

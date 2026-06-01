@@ -1,0 +1,16 @@
+graph,m,S,S_frac,adaptive_err,stopped_native_err,stopped_extrap_err,confirm_baseline,confirm_err
+sx-superuser,714570,32781,0.0459,0.065,0.9999,0.453,,
+sx-superuser,714570,32781,0.0459,,,,TriestImpr,0.9999
+sx-superuser,714570,32781,0.0459,,,,ThinkDAcc,0.9999
+sx-superuser,714570,32781,0.0459,,,,Martingale,0.9999
+sx-superuser,714570,32781,0.0459,,,,NaiveScale,0.9999
+wiki-talk,1394039,131087,0.094,0.034,0.9995,0.4337,,
+wiki-talk,1394039,131087,0.094,,,,TriestImpr,0.9992
+wiki-talk,1394039,131087,0.094,,,,ThinkDAcc,0.9992
+wiki-talk,1394039,131087,0.094,,,,Martingale,0.9992
+wiki-talk,1394039,131087,0.094,,,,NaiveScale,0.9992
+cit-HepPh,3148447,32781,0.0104,0.056,1.0,0.0683,,
+cit-HepPh,3148447,32781,0.0104,,,,TriestImpr,1.0
+cit-HepPh,3148447,32781,0.0104,,,,ThinkDAcc,1.0
+cit-HepPh,3148447,32781,0.0104,,,,Martingale,1.0
+cit-HepPh,3148447,32781,0.0104,,,,NaiveScale,1.0

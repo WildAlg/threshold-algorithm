@@ -1,0 +1,31 @@
+\begin{table*}[t]\centering
+\caption{Iso-accuracy minimum space. Target accuracy (top row) is the best mean relative error the threshold algorithm reaches (largest $Q$), at the realized space shown. For each baseline we report the smallest space fraction at which its accuracy-vs-space frontier first meets that target ($>\!20\%$ = not reached within the swept range). The variance-reduced reservoir samplers match our accuracy at \emph{less} stored space---but only by consuming the \emph{entire} stream (Table~\ref{table:earlystop}), whereas we read a short prefix.}\label{table:isoacc}
+\footnotesize
+\begin{tabular}{|l|r|r|r|}
+\toprule
+Method & sx-superuser & wiki-talk & cit-HepPh \\
+\midrule
+\emph{Adaptive (ours) target} & $0.017$ @ 18\% & $0.013$ @ 19\% & $0.010$ @ 4\% \\
+\midrule
+BuriolPODS & $>$20\% & $>$20\% & $>$20\% \\
+ColorfulTC & 20\% & $>$20\% & 5\% \\
+Doulion & $>$20\% & 20\% & 5\% \\
+FURL & 20\% & $>$20\% & 10\% \\
+GreatI & 20\% & 15\% & 2\% \\
+GreatII & 10\% & 10\% & 1\% \\
+GreatPlus & 15\% & 10\% & 2\% \\
+MVV16 & $>$20\% & 20\% & 5\% \\
+Martingale & 10\% & 10\% & 1\% \\
+MascotC & $>$20\% & 20\% & 5\% \\
+MascotI & $>$20\% & 15\% & 5\% \\
+NaiveScale & $>$20\% & $>$20\% & 5\% \\
+ThinkDAcc & 10\% & 10\% & 1\% \\
+ThinkDFast & 10\% & 10\% & 1\% \\
+TriangleSparsifier & $>$20\% & 20\% & 5\% \\
+TriestBase & $>$20\% & $>$20\% & 5\% \\
+TriestImpr & 10\% & 10\% & 1\% \\
+WRS & 15\% & $>$20\% & 1\% \\
+WedgeSampling & 15\% & $>$20\% & 1\% \\
+\bottomrule
+\end{tabular}
+\end{table*}

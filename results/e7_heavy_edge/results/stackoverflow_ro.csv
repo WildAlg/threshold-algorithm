@@ -1,0 +1,5 @@
+graph,frac,S,mean_err,std_err,n
+stackoverflow,0.05,1409175,0.0091,0.0087,10
+stackoverflow,0.10,2818351,0.0060,0.0048,10
+stackoverflow,0.15,4227527,0.0050,0.0028,10
+stackoverflow,0.20,5636703,0.0024,0.0018,10

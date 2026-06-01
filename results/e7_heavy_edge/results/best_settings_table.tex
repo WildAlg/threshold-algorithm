@@ -1,0 +1,31 @@
+\begin{table*}[t]\centering
+\caption{Best-setting comparison. Each baseline is shown at its \emph{best} operating point over the swept budgets (the space fraction giving its lowest error, every method given only the budget---no $T$); the adaptive algorithm is shown at its largest threshold $Q$. The \emph{Adaptive (ours)} row marks our method, not the column best: the variance-reduced reservoir samplers reach lower error, often at less space. Each cell is mean relative error with the realized space fraction in brackets.}\label{table:bestsettings}
+\footnotesize
+\begin{tabular}{|l|r|r|r|}
+\toprule
+Method & sx-superuser & wiki-talk & cit-HepPh \\
+\midrule
+\emph{Adaptive (ours)} & $0.017$ {\scriptsize[18\%]} & $0.013$ {\scriptsize[19\%]} & $0.010$ {\scriptsize[4\%]} \\
+\midrule
+BuriolPODS & $0.597$ {\scriptsize[20\%]} & $2.447$ {\scriptsize[20\%]} & $0.020$ {\scriptsize[20\%]} \\
+ColorfulTC & $0.017$ {\scriptsize[20\%]} & $0.016$ {\scriptsize[20\%]} & $0.003$ {\scriptsize[10\%]} \\
+Doulion & $0.027$ {\scriptsize[20\%]} & $0.013$ {\scriptsize[20\%]} & $0.004$ {\scriptsize[20\%]} \\
+FURL & $0.016$ {\scriptsize[20\%]} & $0.021$ {\scriptsize[20\%]} & $0.005$ {\scriptsize[20\%]} \\
+GreatI & $0.012$ {\scriptsize[20\%]} & $0.008$ {\scriptsize[20\%]} & $0.002$ {\scriptsize[20\%]} \\
+GreatII & $0.010$ {\scriptsize[20\%]} & $0.006$ {\scriptsize[20\%]} & $0.002$ {\scriptsize[15\%]} \\
+GreatPlus & $0.016$ {\scriptsize[15\%]} & $0.010$ {\scriptsize[10\%]} & $0.002$ {\scriptsize[15\%]} \\
+MVV16 & $0.027$ {\scriptsize[20\%]} & $0.013$ {\scriptsize[20\%]} & $0.004$ {\scriptsize[20\%]} \\
+Martingale & $0.011$ {\scriptsize[20\%]} & $0.008$ {\scriptsize[20\%]} & $0.001$ {\scriptsize[20\%]} \\
+MascotC & $0.027$ {\scriptsize[20\%]} & $0.013$ {\scriptsize[20\%]} & $0.004$ {\scriptsize[20\%]} \\
+MascotI & $0.018$ {\scriptsize[15\%]} & $0.007$ {\scriptsize[20\%]} & $0.003$ {\scriptsize[20\%]} \\
+NaiveScale & $0.023$ {\scriptsize[20\%]} & $0.014$ {\scriptsize[20\%]} & $0.002$ {\scriptsize[20\%]} \\
+ThinkDAcc & $0.011$ {\scriptsize[20\%]} & $0.008$ {\scriptsize[20\%]} & $0.001$ {\scriptsize[20\%]} \\
+ThinkDFast & $0.011$ {\scriptsize[20\%]} & $0.008$ {\scriptsize[20\%]} & $0.001$ {\scriptsize[20\%]} \\
+TriangleSparsifier & $0.027$ {\scriptsize[20\%]} & $0.013$ {\scriptsize[20\%]} & $0.004$ {\scriptsize[20\%]} \\
+TriestBase & $0.022$ {\scriptsize[20\%]} & $0.020$ {\scriptsize[20\%]} & $0.002$ {\scriptsize[20\%]} \\
+TriestImpr & $0.011$ {\scriptsize[20\%]} & $0.008$ {\scriptsize[20\%]} & $0.001$ {\scriptsize[20\%]} \\
+WRS & $0.011$ {\scriptsize[15\%]} & $0.015$ {\scriptsize[5\%]} & $0.002$ {\scriptsize[20\%]} \\
+WedgeSampling & $0.016$ {\scriptsize[15\%]} & $0.211$ {\scriptsize[2\%]} & $0.002$ {\scriptsize[20\%]} \\
+\bottomrule
+\end{tabular}
+\end{table*}

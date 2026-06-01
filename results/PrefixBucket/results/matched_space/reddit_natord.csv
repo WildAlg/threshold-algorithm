@@ -1,0 +1,20 @@
+graph,m,S_nat,S_frac,Q,method,mean_err,std_err,note
+reddit,124330,811,0.00652,60,Adaptive (ours),530.952,,"stops at Q, extrapolates"
+reddit,124330,811,0.00652,60,ColorfulTC,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,Doulion,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,FURL,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,GreatI,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,GreatII,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,GreatPlus,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,MVV16,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,Martingale,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,MascotC,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,MascotI,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,NaiveScale,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,ThinkDAcc,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,ThinkDFast,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,TriangleSparsifier,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,TriestBase,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,TriestImpr,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,WRS,0.9999,530.952,native|extrap
+reddit,124330,811,0.00652,60,WedgeSampling,0.9999,535.281,native|extrap

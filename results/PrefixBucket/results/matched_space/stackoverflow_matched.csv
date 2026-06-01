@@ -1,0 +1,17 @@
+graph,S,S_frac,baseline,mean_err,std_err,n,note
+stackoverflow,262160,0.0093,Adaptive(threshold),0.121,,,GBBS mult=5
+stackoverflow,262160,0.0093,BuriolPODS,,,3,timeout
+stackoverflow,262160,0.0093,ColorfulTC,,,17,timeout
+stackoverflow,262160,0.0093,Doulion,0.0806,0.051,20,
+stackoverflow,262160,0.0093,FURL,,,16,timeout
+stackoverflow,262160,0.0093,GreatI,,,9,timeout
+stackoverflow,262160,0.0093,GreatII,,,10,timeout
+stackoverflow,262160,0.0093,GreatPlus,,,10,timeout
+stackoverflow,262160,0.0093,MVV16,0.0806,0.051,20,
+stackoverflow,262160,0.0093,Martingale,,,13,timeout
+stackoverflow,262160,0.0093,MascotC,0.0806,0.051,20,
+stackoverflow,262160,0.0093,MascotI,,,19,timeout
+stackoverflow,262160,0.0093,NaiveScale,0.07,0.0481,20,
+stackoverflow,262160,0.0093,ThinkDAcc,,,14,timeout
+stackoverflow,262160,0.0093,ThinkDFast,,,15,timeout
+stackoverflow,262160,0.0093,TriangleSparsifier,0.0806,0.051,20,

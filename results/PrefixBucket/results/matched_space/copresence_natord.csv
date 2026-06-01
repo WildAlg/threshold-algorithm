@@ -1,0 +1,21 @@
+graph,m,S_nat,S_frac,Q,method,mean_err,std_err,note
+copresence,16725,97,0.0058,50,Adaptive (ours),358.4698,,"stops at Q, extrapolates"
+copresence,16725,97,0.0058,50,BuriolPODS,0.9999,415.985,native|extrap
+copresence,16725,97,0.0058,50,ColorfulTC,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,Doulion,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,FURL,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,GreatI,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,GreatII,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,GreatPlus,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,MVV16,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,Martingale,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,MascotC,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,MascotI,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,NaiveScale,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,ThinkDAcc,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,ThinkDFast,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,TriangleSparsifier,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,TriestBase,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,TriestImpr,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,WRS,0.9999,358.4698,native|extrap
+copresence,16725,97,0.0058,50,WedgeSampling,0.9999,411.0932,native|extrap
